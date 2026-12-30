@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-model-scout"
+version = "1.0.0"
+description = "Read-only inventory and duplicate detection for ComfyUI model folders"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "ComfyUI Model Scout contributors"}]
+keywords = ["comfyui", "ai", "models", "model-management", "cli"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.scripts]
+comfyui-model-scout = "comfyui_model_scout.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["comfyui_model_scout*"]
